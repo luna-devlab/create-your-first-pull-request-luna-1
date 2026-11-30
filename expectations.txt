@@ -1,0 +1,9 @@
+My expectations for CMSC 100
+
+I expect to learn how a full web app works from front to back, from HTML and CSS to React on the client and Express and MongoDB on the server.
+
+I'm more drawn to the backend, so I'm hoping to get better at building APIs, handling data properly, and protecting routes.
+
+I also expect to get more comfortable with Git and GitHub, especially working with groupmates through branches, commits, and pull requests without breaking each other's work.
+
+By the end, I want to be able to build and explain my own code with confidence, not just make it run.
